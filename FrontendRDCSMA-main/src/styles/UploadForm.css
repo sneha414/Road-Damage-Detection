@@ -1,0 +1,71 @@
+/* UploadForm.css */
+
+.upload-container {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+    background: #cf2a2a;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.upload-form input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.upload-form button {
+    background: #3498db;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.upload-form button:hover {
+    background: #2980b9;
+}
+
+.upload-result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.success {
+    background: #ecfdf5;
+    color: #2d6a4f;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.error {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.image-preview {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.image-preview img {
+    width: 100px;
+    height: auto;
+    border-radius: 5px;
+    border: 2px solid #ddd;
+}

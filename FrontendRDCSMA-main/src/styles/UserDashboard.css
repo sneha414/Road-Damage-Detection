@@ -1,0 +1,202 @@
+/* 🌟 Dashboard Container */
+.dashboard-container {
+    width: 100%;
+    max-width: 800px;
+    margin: 80px auto 20px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.8); /* ✅ Semi-transparent white */
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 80vh;
+}
+
+/* 📝 Title */
+.dashboard-title {
+    font-size: 2rem;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+/* 🆙 Upload & Camera Options */
+.upload-options {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* 📁 File Upload Button */
+.file-upload {
+    display: inline-block;
+    background: #27bc45;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.file-upload input {
+    display: none;
+}
+
+.file-upload:hover {
+    background: #218838;
+}
+
+/* 📸 Camera Button */
+.camera-button {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.camera-button:hover {
+    background: #0056b3;
+}
+
+/* 🎥 Camera Container */
+.camera-container {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+video {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 10px;
+    border: 3px solid #ccc;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* 📸 Capture Button */
+.capture-button {
+    margin-top: 10px;
+    background: #ffc107;
+    color: black;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.capture-button:hover {
+    background: #e0a800;
+}
+
+/* 🚀 Upload Image Button */
+.upload-btn {
+    background: #17a2b8;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s ease;
+}
+
+.upload-btn:hover {
+    background: #138496;
+}
+
+/* 📤 Upload Result Container */
+.upload-result {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    width: 100%;
+}
+
+.upload-result h3 {
+    color: #28a745;
+}
+
+.upload-result p {
+    color: #333;
+    font-size: 14px;
+}
+
+/* ❌ Error Message */
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+/* 🖼️ Image Previews */
+.image-preview {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.image-container {
+    text-align: center;
+}
+
+.image-preview h4 {
+    color: #333;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.uploaded-image {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 10px;
+    border: 3px solid #ccc;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* 📜 View Status Button */
+.status-btn {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px 20px;
+    font-size: 18px;
+    font-weight: bold;
+    background: #6c757d;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.status-btn:hover {
+    background: #5a6268;
+}
+.upload-options-row {
+  display: flex;
+  gap: 15px; /* Space between buttons */
+  justify-content: center; /* Center the buttons horizontally */
+  flex-wrap: wrap; /* Allow wrapping on smaller screens */
+}
+.status-instruction {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #555;
+  text-align: center;
+}
